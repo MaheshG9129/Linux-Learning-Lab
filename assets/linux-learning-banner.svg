@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Linux Learning Lab</title>
+  <desc id="desc">A clean terminal-inspired banner for a Linux learning repository.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#102a43"/>
+      <stop offset="1" stop-color="#176b87"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+  <rect x="70" y="62" width="1060" height="176" rx="16" fill="#0b1726" opacity=".72" stroke="#8bd3e6" stroke-opacity=".45"/>
+  <circle cx="105" cy="91" r="7" fill="#ff8a80"/>
+  <circle cx="130" cy="91" r="7" fill="#ffd166"/>
+  <circle cx="155" cy="91" r="7" fill="#7bd88f"/>
+  <text x="105" y="158" fill="#8bd3e6" font-family="Consolas, monospace" font-size="24">$</text>
+  <text x="140" y="158" fill="#ffffff" font-family="Arial, sans-serif" font-size="48" font-weight="700">LINUX LEARNING LAB</text>
+  <text x="105" y="199" fill="#c6e6ef" font-family="Arial, sans-serif" font-size="22">Learn • Practise • Document • Improve</text>
+</svg>
