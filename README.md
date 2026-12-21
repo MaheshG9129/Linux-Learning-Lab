@@ -1,3 +1,12 @@
+![Linux Learning Lab overview](assets/linux-lab-overview.svg)
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-Linux%20Fundamentals-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux Fundamentals"/>
+  <img src="https://img.shields.io/badge/Environment-Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu"/>
+  <img src="https://img.shields.io/badge/Shell-Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
+  <img src="https://img.shields.io/badge/Practice-Hands--on-2563EB?style=for-the-badge" alt="Hands-on practice"/>
+</p>
+
 # Linux Learning Lab
 
 A hands-on repository documenting my Linux learning journey through practical exercises and beginner-friendly notes.
